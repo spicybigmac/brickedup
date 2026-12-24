@@ -87,8 +87,6 @@ Set exactly one mode in `.env`.
 
 Run Stable Fast 3D in your Kaggle notebook, start its ngrok tunnel, then copy the current public tunnel URL into `.env`:
 
-# NOTE: during the Judging period, I will be running a Kaggle server: Use the following SF3D_NGROK_URL: https://during-kimono-even.ngrok-free.dev
-
 ```env
 SF3D_PROVIDER=ngrok
 SF3D_NGROK_URL=https://xxxx.ngrok-free.app
